@@ -1,0 +1,7 @@
+opencv-python
+numpy
+scikit-learn
+scikit-image
+matplotlib
+pandas
+torch
